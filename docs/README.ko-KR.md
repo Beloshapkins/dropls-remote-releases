@@ -8,8 +8,8 @@
 클라우드 없음 · 계정 없음 · TLS 1.3 + SHA‑256
 
 [![Website](https://img.shields.io/badge/Website-dropls.app-6486ff?style=flat-square)](https://dropls.app/en/remote/)
-[![Latest Release](https://img.shields.io/badge/Release-v0.3.1-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.1)
-[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_egui-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.1)
+[![Latest Release](https://img.shields.io/badge/Release-v0.3.2-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.2)
+[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_egui-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.2)
 
 [English](../README.md) · [Русский](README.ru.md) · [Беларуская](README.be.md) · [Українська](README.uk.md) · [Deutsch](README.de-DE.md) · [Español](README.es-419.md) · [Português](README.pt-BR.md) · [Bahasa Indonesia](README.id.md) · **한국어** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
@@ -17,18 +17,18 @@
 
 ---
 
-### 최신 릴리스 — `v0.3.1`
+### 최신 릴리스 — `v0.3.2`
 
 모든 데스크톱 버전(**macOS, Windows, Linux**)은 통합 네이티브 **Rust 코어 + egui**로 동작합니다 (즉시 실행, 낮은 지연 시간, Electron / WebView 없음).
 
 | 플랫폼 | 버전 | 다운로드 |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.3.1` | [DroplsRemote-macOS-0.3.1-arm64.dmg](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.1/DroplsRemote-macOS-0.3.1-arm64.dmg) (`6.3 MB`) |
-| **Windows** (Windows 10/11 x64) | `0.3.1` | [DroplsRemote-Windows-0.3.1-x64-Setup.exe](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.1/DroplsRemote-Windows-0.3.1-x64-Setup.exe) (`4.1 MB`) · [포터블 `.exe`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.1/DroplsRemote-Windows-0.3.1-x64.exe) (`11 MB`) |
-| **Linux** (Ubuntu / Debian x64) | `0.3.1` | [DroplsRemote-Linux-0.3.1-amd64.deb](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.1/DroplsRemote-Linux-0.3.1-amd64.deb) (`8.2 MB`) · [포터블 `.tar.gz`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.1/DroplsRemote-Linux-0.3.1-x64.tar.gz) (`11 MB`) |
-| **체크섬** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.1/SHA256SUMS.txt) |
+| **macOS** (Apple Silicon, macOS 13+) | `0.3.2` | [DroplsRemote-macOS-0.3.2-arm64.dmg](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-macOS-0.3.2-arm64.dmg) (`6.3 MB`) |
+| **Windows** (Windows 10/11 x64) | `0.3.2` | [DroplsRemote-Windows-0.3.2-x64-Setup.exe](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Windows-0.3.2-x64-Setup.exe) (`4.1 MB`) · [포터블 `.exe`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Windows-0.3.2-x64.exe) (`11 MB`) |
+| **Linux** (Ubuntu / Debian x64) | `0.3.2` | [DroplsRemote-Linux-0.3.2-amd64.deb](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Linux-0.3.2-amd64.deb) (`8.2 MB`) · [포터블 `.tar.gz`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Linux-0.3.2-x64.tar.gz) (`11 MB`) |
+| **체크섬** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/SHA256SUMS.txt) |
 
-#### `v0.3.1`의 새로운 기능
+#### `v0.3.2`의 새로운 기능
 - **네이티브 Rust 재작성:** macOS, Windows, Linux 빌드가 단일 Rust 워크스페이스(`dropls-remote-core` + `egui`)로 통합되었으며 Electron이 완전히 제거되었습니다.
 - **Linux 버전 추가:** `.deb` 패키지, 포터블 `.tar.gz` (`install.sh` / `uninstall.sh`), Wayland 클립보드 지원.
 - **새 Dropls Remote 로고:** macOS(`.icns`), Windows(`.ico`), Linux(`.png`)에 `Remote` 배지가 적용되었습니다.
