@@ -8,8 +8,8 @@
 Tanpa cloud · Tanpa akun · TLS 1.3 + SHA‑256
 
 [![Website](https://img.shields.io/badge/Website-dropls.app-6486ff?style=flat-square)](https://dropls.app/en/remote/)
-[![Latest Release](https://img.shields.io/badge/Release-v0.3.2-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.2)
-[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_egui-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.2)
+[![Latest Release](https://img.shields.io/badge/Release-v0.3.3-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.3)
+[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_egui-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.3)
 
 [English](../README.md) · [Русский](README.ru.md) · [Беларуская](README.be.md) · [Українська](README.uk.md) · [Deutsch](README.de-DE.md) · [Español](README.es-419.md) · [Português](README.pt-BR.md) · **Bahasa Indonesia** · [한국어](README.ko-KR.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
@@ -17,18 +17,18 @@ Tanpa cloud · Tanpa akun · TLS 1.3 + SHA‑256
 
 ---
 
-### Rilis Terbaru — `v0.3.2`
+### Rilis Terbaru — `v0.3.3`
 
 Semua versi desktop (**macOS, Windows, Linux**) berjalan di inti native **Rust + egui** terpadu (buka instan, latensi rendah, tanpa Electron maupun WebView).
 
 | Platform | Versi | Unduh |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.3.2` | [DroplsRemote-macOS-0.3.2-arm64.dmg](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-macOS-0.3.2-arm64.dmg) (`6.3 MB`) |
-| **Windows** (Windows 10/11 x64) | `0.3.2` | [DroplsRemote-Windows-0.3.2-x64-Setup.exe](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Windows-0.3.2-x64-Setup.exe) (`4.1 MB`) · [Portabel `.exe`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Windows-0.3.2-x64.exe) (`11 MB`) |
-| **Linux** (Ubuntu / Debian x64) | `0.3.2` | [DroplsRemote-Linux-0.3.2-amd64.deb](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Linux-0.3.2-amd64.deb) (`8.2 MB`) · [Portabel `.tar.gz`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Linux-0.3.2-x64.tar.gz) (`11 MB`) |
-| **Checksum** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/SHA256SUMS.txt) |
+| **macOS** (Apple Silicon, macOS 13+) | `0.3.3` | [DroplsRemote-macOS-0.3.3-arm64.dmg](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-macOS-0.3.3-arm64.dmg) (`6.4 MB`) |
+| **Windows** (Windows 10/11 x64) | `0.3.3` | [DroplsRemote-Windows-0.3.3-x64-Setup.exe](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Windows-0.3.3-x64-Setup.exe) (`4.1 MB`) · [Portabel `.exe`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Windows-0.3.3-x64.exe) (`12 MB`) |
+| **Linux** (Ubuntu / Debian x64) | `0.3.3` | [DroplsRemote-Linux-0.3.3-amd64.deb](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Linux-0.3.3-amd64.deb) (`7.6 MB`) · [Portabel `.tar.gz`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Linux-0.3.3-x64.tar.gz) (`10 MB`) |
+| **Checksum** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/SHA256SUMS.txt) |
 
-#### Yang baru di `v0.3.2`
+#### Yang baru di `v0.3.3`
 - **Dibangun ulang dengan Rust native:** build macOS, Windows, dan Linux kini berasal dari satu workspace Rust (`dropls-remote-core` + `egui`); Electron telah dihapus sepenuhnya.
 - **Dukungan Linux:** paket `.deb`, arsip portabel `.tar.gz` (`install.sh` / `uninstall.sh`), dan dukungan papan klip Wayland.
 - **Logo baru Dropls Remote** dengan lencana `Remote` biru gelap untuk macOS (`.icns`), Windows (`.ico`), dan Linux (`.png`).

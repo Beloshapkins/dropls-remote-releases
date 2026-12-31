@@ -8,8 +8,8 @@
 Sin nube · Sin cuentas · TLS 1.3 + SHA‑256
 
 [![Website](https://img.shields.io/badge/Website-dropls.app-6486ff?style=flat-square)](https://dropls.app/en/remote/)
-[![Latest Release](https://img.shields.io/badge/Release-v0.3.2-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.2)
-[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_egui-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.2)
+[![Latest Release](https://img.shields.io/badge/Release-v0.3.3-4fca8c?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.3)
+[![Powered by Rust](https://img.shields.io/badge/Desktop_Core-Rust_%2B_egui-f74c00?style=flat-square)](https://github.com/Beloshapkins/dropls-remote-releases/releases/tag/v0.3.3)
 
 [English](../README.md) · [Русский](README.ru.md) · [Беларуская](README.be.md) · [Українська](README.uk.md) · [Deutsch](README.de-DE.md) · **Español** · [Português](README.pt-BR.md) · [Bahasa Indonesia](README.id.md) · [한국어](README.ko-KR.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
@@ -17,18 +17,18 @@ Sin nube · Sin cuentas · TLS 1.3 + SHA‑256
 
 ---
 
-### Última versión — `v0.3.2`
+### Última versión — `v0.3.3`
 
 Todas las versiones de escritorio (**macOS, Windows y Linux**) funcionan con el núcleo nativo unificado **Rust + egui** (inicio instantáneo, baja latencia, sin Electron ni WebView).
 
 | Plataforma | Versión | Descargar |
 |---|---|---|
-| **macOS** (Apple Silicon, macOS 13+) | `0.3.2` | [DroplsRemote-macOS-0.3.2-arm64.dmg](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-macOS-0.3.2-arm64.dmg) (`6.3 MB`) |
-| **Windows** (Windows 10/11 x64) | `0.3.2` | [DroplsRemote-Windows-0.3.2-x64-Setup.exe](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Windows-0.3.2-x64-Setup.exe) (`4.1 MB`) · [Portátil `.exe`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Windows-0.3.2-x64.exe) (`11 MB`) |
-| **Linux** (Ubuntu / Debian x64) | `0.3.2` | [DroplsRemote-Linux-0.3.2-amd64.deb](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Linux-0.3.2-amd64.deb) (`8.2 MB`) · [Portátil `.tar.gz`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/DroplsRemote-Linux-0.3.2-x64.tar.gz) (`11 MB`) |
-| **Sumas de verificación** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.2/SHA256SUMS.txt) |
+| **macOS** (Apple Silicon, macOS 13+) | `0.3.3` | [DroplsRemote-macOS-0.3.3-arm64.dmg](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-macOS-0.3.3-arm64.dmg) (`6.4 MB`) |
+| **Windows** (Windows 10/11 x64) | `0.3.3` | [DroplsRemote-Windows-0.3.3-x64-Setup.exe](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Windows-0.3.3-x64-Setup.exe) (`4.1 MB`) · [Portátil `.exe`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Windows-0.3.3-x64.exe) (`12 MB`) |
+| **Linux** (Ubuntu / Debian x64) | `0.3.3` | [DroplsRemote-Linux-0.3.3-amd64.deb](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Linux-0.3.3-amd64.deb) (`7.6 MB`) · [Portátil `.tar.gz`](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/DroplsRemote-Linux-0.3.3-x64.tar.gz) (`10 MB`) |
+| **Sumas de verificación** | — | [SHA256SUMS.txt](https://github.com/Beloshapkins/dropls-remote-releases/releases/download/v0.3.3/SHA256SUMS.txt) |
 
-#### Novedades en `v0.3.2`
+#### Novedades en `v0.3.3`
 - **Versión nativa en Rust:** las compilaciones para macOS, Windows y Linux se generan desde un único proyecto Rust (`dropls-remote-core` + `egui`); Electron fue eliminado por completo.
 - **Versión para Linux:** paquete `.deb`, archivo portátil `.tar.gz` (`install.sh` / `uninstall.sh`) y soporte para portapapeles de Wayland.
 - **Nuevo logotipo de Dropls Remote** con insignia `Remote` azul oscuro para macOS (`.icns`), Windows (`.ico`) y Linux (`.png`).
